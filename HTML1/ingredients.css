@@ -1,0 +1,477 @@
+/*================ RESET ================*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+text-decoration:none;
+list-style:none;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+:root{
+
+--primary:#5E2D79;
+--camel:#B7904B;
+--camel-hover:#9E8861;
+--bg:#FAF8F5;
+--white:#fff;
+--text:#555;
+--shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+body{
+
+background:var(--bg);
+color:var(--text);
+
+}
+
+/*================ HEADER ================*/
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:22px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.95);
+backdrop-filter:blur(12px);
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+z-index:999;
+
+}
+
+.logo{
+
+font-size:34px;
+font-family:'Cormorant Garamond',serif;
+font-weight:700;
+color:var(--primary);
+
+}
+
+.logo span{
+
+color:var(--camel);
+
+}
+
+nav{
+
+display:flex;
+gap:35px;
+
+}
+
+nav a{
+
+color:#333;
+font-weight:500;
+transition:.3s;
+
+}
+
+nav a:hover,
+nav .active{
+
+color:var(--primary);
+
+}
+
+.header-icons{
+
+display:flex;
+gap:20px;
+
+}
+
+.header-icons a{
+
+color:var(--primary);
+font-size:20px;
+transition:.3s;
+
+}
+
+.header-icons a:hover{
+
+color:var(--camel);
+
+}
+
+/*================ HERO ================*/
+
+.hero{
+
+margin-top:85px;
+min-height:70vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 8%;
+background:linear-gradient(rgba(94,45,121,.82),rgba(94,45,121,.82)),
+url("../images/ingredients/banner.jpg") center/cover;
+
+}
+
+.hero-content{
+
+max-width:700px;
+color:white;
+
+}
+
+.hero h1{
+
+font-size:70px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:25px;
+
+}
+
+.hero p{
+
+font-size:19px;
+line-height:1.9;
+margin-bottom:35px;
+
+}
+
+.btn{
+
+display:inline-block;
+padding:18px 42px;
+background:var(--camel);
+color:white;
+border-radius:50px;
+font-weight:600;
+transition:.35s;
+
+}
+
+.btn:hover{
+
+background:white;
+color:var(--primary);
+transform:translateY(-5px);
+
+}
+
+/*================ INTRO ================*/
+
+.intro{
+
+padding:120px 8%;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+
+}
+
+.intro span{
+
+letter-spacing:4px;
+color:var(--camel);
+
+}
+
+.intro h2{
+
+font-size:52px;
+font-family:'Cormorant Garamond',serif;
+color:var(--primary);
+margin:20px 0;
+
+}
+
+.intro p{
+
+line-height:1.9;
+
+}
+
+.intro img{
+
+width:100%;
+border-radius:30px;
+box-shadow:var(--shadow);
+
+}
+
+/*================ TITLE ================*/
+
+.title{
+
+text-align:center;
+margin-bottom:60px;
+
+}
+
+.title h2{
+
+font-size:50px;
+font-family:'Cormorant Garamond',serif;
+color:var(--primary);
+
+}
+
+.title p{
+
+margin-top:15px;
+color:#777;
+
+}
+
+/*================ INGREDIENTS ================*/
+
+.ingredients{
+
+padding:120px 8%;
+background:white;
+
+}
+
+.ingredient-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:35px;
+
+}
+
+.ingredient-card{
+
+background:#FAF8F5;
+padding:35px;
+border-radius:30px;
+text-align:center;
+transition:.4s;
+box-shadow:var(--shadow);
+
+}
+
+.ingredient-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.ingredient-card img{
+
+width:120px;
+height:120px;
+object-fit:contain;
+margin-bottom:25px;
+transition:.4s;
+
+}
+
+.ingredient-card:hover img{
+
+transform:scale(1.08) rotate(-5deg);
+
+}
+
+.ingredient-card h3{
+
+font-size:30px;
+font-family:'Cormorant Garamond',serif;
+color:var(--primary);
+margin-bottom:15px;
+
+}
+
+.ingredient-card p{
+
+line-height:1.8;
+
+}
+
+/*================ BENEFITS ================*/
+
+.benefits{
+
+padding:110px 8%;
+background:var(--primary);
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+
+}
+
+.box{
+
+background:rgba(255,255,255,.08);
+padding:40px;
+text-align:center;
+border-radius:25px;
+color:white;
+transition:.35s;
+
+}
+
+.box:hover{
+
+background:var(--camel);
+transform:translateY(-8px);
+
+}
+
+.box i{
+
+font-size:45px;
+margin-bottom:20px;
+
+}
+
+.box h3{
+
+font-size:24px;
+
+}
+
+/*================ CTA ================*/
+
+.cta{
+
+padding:120px 8%;
+text-align:center;
+
+}
+
+.cta h2{
+
+font-size:55px;
+font-family:'Cormorant Garamond',serif;
+color:var(--primary);
+
+}
+
+.cta p{
+
+margin:25px auto 40px;
+max-width:650px;
+line-height:1.8;
+
+}
+
+.cta a{
+
+display:inline-block;
+padding:18px 45px;
+background:var(--camel);
+color:white;
+border-radius:50px;
+font-weight:600;
+transition:.35s;
+
+}
+
+.cta a:hover{
+
+background:var(--primary);
+transform:translateY(-5px);
+
+}
+
+/*================ FOOTER ================*/
+
+footer{
+
+background:#2E173A;
+padding:70px;
+text-align:center;
+color:rgb(255, 255, 255);
+
+}
+
+footer h2{
+
+font-size:42px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:15px;
+
+}
+
+footer p{
+
+margin-top:10px;
+opacity:.85;
+
+}
+
+/*================ RESPONSIVE ================*/
+
+@media(max-width:992px){
+
+.intro{
+
+grid-template-columns:1fr;
+
+}
+
+.benefits{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.hero h1{
+
+font-size:52px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+nav{
+
+display:none;
+
+}
+
+.hero{
+
+padding:120px 20px;
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.benefits{
+
+grid-template-columns:1fr;
+
+}
+
+.title h2{
+
+font-size:38px;
+
+}
+
+}

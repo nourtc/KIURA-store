@@ -1,0 +1,380 @@
+/*================ RESET ================*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+text-decoration:none;
+list-style:none;
+}
+
+:root{
+
+--primary:#5E2D79;
+--camel:#B7904B;
+--camel-hover:#9E8861;
+--bg:#FAF8F5;
+--white:#fff;
+--shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+body{
+
+background:var(--bg);
+
+}
+
+/*================ HEADER ================*/
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:22px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+z-index:999;
+
+}
+
+.logo{
+
+font-size:35px;
+font-family:'Cormorant Garamond',serif;
+font-weight:700;
+color:var(--primary);
+
+}
+
+.logo span{
+
+color:var(--camel);
+
+}
+
+nav{
+
+display:flex;
+gap:35px;
+
+}
+
+nav a{
+
+color:#333;
+font-weight:500;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:var(--primary);
+
+}
+
+.icons{
+
+display:flex;
+gap:20px;
+font-size:20px;
+color:var(--primary);
+
+}
+
+.icons i{
+
+cursor:pointer;
+transition:.3s;
+
+}
+
+.icons i:hover{
+
+color:var(--camel);
+
+}
+
+/*================ SHOP HERO ================*/
+
+.shop-hero{
+
+margin-top:90px;
+padding:90px 8%;
+text-align:center;
+background:linear-gradient(135deg,#5E2D79,#7C3E9E);
+color:white;
+
+}
+
+.shop-hero h1{
+
+font-size:60px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:15px;
+
+}
+
+.shop-hero p{
+
+font-size:18px;
+opacity:.9;
+
+}
+
+/*================ FILTER ================*/
+
+.filter{
+
+padding:60px 8%;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+
+}
+
+.filter button{
+
+padding:14px 30px;
+border:none;
+border-radius:50px;
+background:white;
+cursor:pointer;
+font-size:15px;
+font-weight:600;
+transition:.3s;
+box-shadow:var(--shadow);
+
+}
+
+.filter button:hover,
+.filter .active{
+
+background:var(--camel);
+color:white;
+
+}
+
+/*================ PRODUCTS ================*/
+
+.products{
+
+padding:0 8% 120px;
+
+}
+
+.product-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+gap:35px;
+
+}
+
+.card{
+
+background:white;
+border-radius:30px;
+padding:30px;
+text-align:center;
+position:relative;
+overflow:hidden;
+transition:.4s;
+box-shadow:var(--shadow);
+
+}
+
+.card:hover{
+
+transform:translateY(-12px);
+box-shadow:0 20px 45px rgba(94,45,121,.18);
+
+}
+
+.card img{
+
+width:210px;
+height:220px;
+object-fit:contain;
+transition:.4s;
+
+}
+
+.card:hover img{
+
+transform:scale(1.08) rotate(-4deg);
+
+}
+
+/*================ SALE ================*/
+
+.sale{
+
+position:absolute;
+top:20px;
+left:20px;
+background:var(--camel);
+color:white;
+padding:8px 18px;
+border-radius:50px;
+font-size:12px;
+font-weight:600;
+
+}
+
+/*================ ICONS ================*/
+
+.card .icons{
+
+position:absolute;
+top:20px;
+right:-60px;
+display:flex;
+flex-direction:column;
+gap:15px;
+transition:.4s;
+
+}
+
+.card:hover .icons{
+
+right:20px;
+
+}
+
+.card .icons i{
+
+width:42px;
+height:42px;
+background:white;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+cursor:pointer;
+box-shadow:0 8px 20px rgba(0,0,0,.12);
+transition:.3s;
+
+}
+
+.card .icons i:hover{
+
+background:var(--primary);
+color:white;
+
+}
+
+/*================ TEXT ================*/
+
+.card h3{
+
+margin-top:20px;
+font-size:24px;
+font-family:'Cormorant Garamond',serif;
+color:var(--primary);
+
+}
+
+.card p{
+
+margin:10px 0;
+color:#777;
+
+}
+
+.price{
+
+font-size:26px;
+font-weight:700;
+color:var(--primary);
+margin:20px 0;
+
+}
+
+/*================ BUTTON ================*/
+
+.card a{
+
+display:inline-block;
+padding:15px 35px;
+background:var(--camel);
+color:white;
+border-radius:50px;
+font-weight:600;
+transition:.35s;
+
+}
+
+.card a:hover{
+
+background:var(--primary);
+transform:translateY(-3px);
+
+}
+
+/*================ FOOTER ================*/
+
+footer{
+
+background:#2E173A;
+padding:60px;
+text-align:center;
+color:white;
+
+}
+
+footer h2{
+
+font-size:40px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:15px;
+
+}
+
+/*================ RESPONSIVE ================*/
+
+@media(max-width:900px){
+
+nav{
+
+display:none;
+
+}
+
+.shop-hero h1{
+
+font-size:45px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.product-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.filter{
+
+gap:12px;
+
+}
+
+.filter button{
+
+padding:12px 20px;
+
+}
+
+}
